@@ -22,4 +22,4 @@ CS & CE student . Linux daily driver.
 
 ---
 
-_Pinned repos below. The router one is the most interesting._
+_Pinned repos below. The router extender one is the most interesting._
